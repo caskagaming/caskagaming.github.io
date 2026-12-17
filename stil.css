@@ -59,6 +59,16 @@ a{color:var(--limon)}
 .vitrin .kucuk{grid-column:1/-1;font-size:1rem}
 .vitrin a:not(.dugme){color:#9c2a20}
 
+/* Sosyal hesaplar, raftaki fiyat etiketleri gibi */
+.takip{padding:0 var(--yan) clamp(64px,8vw,110px)}
+.takip h2{margin-bottom:.35em}
+.etiketler{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.etiketler a{display:block;height:100%;padding:22px 18px 20px 50px;color:var(--murekkep);text-decoration:none;background:radial-gradient(circle at 27px 50%,transparent 7px,var(--krem) 7.6px);clip-path:polygon(24px 0,100% 0,100% 100%,24px 100%,0 72%,0 28%)}
+.etiketler b{display:block;font:800 1.6rem/1.1 "Baloo 2",Figtree,sans-serif}
+.etiketler span{display:block;font-size:1rem;line-height:1.35;overflow-wrap:anywhere}
+.etiketler a:hover{background:radial-gradient(circle at 27px 50%,transparent 7px,var(--limon) 7.6px)}
+.etiketler li:focus-within:has(:focus-visible){outline:3px solid var(--limon);outline-offset:4px;border-radius:6px}
+
 .alt{padding:40px var(--yan) 56px;background:var(--derin);display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:end}
 .alt p{margin:0}.alt .marka{display:block;margin-bottom:8px}
 .alt nav{display:flex;flex-wrap:wrap;gap:8px 28px}.alt nav a{padding:8px 0}
@@ -67,6 +77,8 @@ a{color:var(--limon)}
 .metin h1{font-size:clamp(2.1rem,6vw,3.2rem);margin-bottom:.4em}
 .metin h2{font-size:1.5rem;margin:1.7em 0 .4em}
 
+@media(max-width:1000px){.etiketler{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.etiketler{grid-template-columns:1fr;gap:14px}}
 @media(max-width:800px){
  .giris{display:block;min-height:0;padding-top:76px}
  .giris .soz{width:auto;margin:0 var(--kenar);padding:0 0 12px}
