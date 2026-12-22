@@ -44,6 +44,7 @@ a{color:var(--limon)}
 .gunler{background:var(--derin);padding:clamp(44px,6vw,84px) 0}
 .gunler h2,.gunler>p{margin-left:var(--yan);margin-right:var(--yan)}
 .gunler h2{margin-bottom:.35em}
+.gunler .not{font-size:.9rem;opacity:.8;margin-top:0;margin-bottom:0}
 .serit{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:var(--yan);padding:20px var(--yan) 24px;margin:0;list-style:none;scrollbar-color:var(--limon) transparent}
 .serit li{flex:none;width:min(66vw,270px);scroll-snap-align:start}
 .serit img{width:100%;height:auto;border-radius:16px}
